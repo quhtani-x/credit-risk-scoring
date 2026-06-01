@@ -2,8 +2,8 @@ import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import classification_report, roc_auc_score, roc_curve
+# DISCLAIMER , some  comments has been added by Ai as my code didnt have much comments and i told the Ai to explain the code , also remove dead commented code
 
-# CREDIT RISK SCORING.
 # predicts whether a loan applicant will default, using logistic regression.
 # features: income, loan amount, credit history length, existing debt.
 # it trains on synthetic-but-realistic applicants, reports accuracy + AUC, then
